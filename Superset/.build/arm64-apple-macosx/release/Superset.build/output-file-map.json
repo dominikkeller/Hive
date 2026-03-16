@@ -1,0 +1,67 @@
+{
+  "": {
+    "dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/Superset.d",
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/Superset.o",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/master.swiftdeps"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/ContentView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ContentView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ContentView.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/Project.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/Project.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/Project~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/Project.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/Project.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/ProjectStore.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ProjectStore.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ProjectStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ProjectStore.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ProjectStore.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/SessionManager.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SessionManager.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SessionManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SessionManager.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SessionManager.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/TerminalSession.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalSession.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalSession~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalSession.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalSession.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/SupersetApp.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SupersetApp.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SupersetApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SupersetApp.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SupersetApp.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/ProjectRow.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ProjectRow.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ProjectRow~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ProjectRow.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/ProjectRow.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/SidebarView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SidebarView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SidebarView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SidebarView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/SidebarView.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/TerminalSessionView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalSessionView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalSessionView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalSessionView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalSessionView.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/TerminalTabView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalTabView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalTabView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalTabView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Superset.build/TerminalTabView.dia"
+  }
+}

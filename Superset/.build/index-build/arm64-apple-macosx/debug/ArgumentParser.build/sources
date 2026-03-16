@@ -1,0 +1,51 @@
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Completions/BashCompletionsGenerator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Completions/CompletionsGenerator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Completions/FishCompletionsGenerator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Completions/ZshCompletionsGenerator.swift
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/Argument.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/ArgumentDiscussion.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/ArgumentHelp.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/ArgumentVisibility.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/CompletionKind.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/Errors.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/Flag.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/NameSpecification.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/Option.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/OptionGroup.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Properties/ParentCommand.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/AsyncParsableCommand.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/CommandConfiguration.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/CommandGroup.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/EnumerableFlag.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/ExpressibleByArgument.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/ParsableArguments.swift'
+'/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsable Types/ParsableCommand.swift'
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ArgumentDecoder.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ArgumentDefinition.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ArgumentSet.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/CommandParser.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/InputKey.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/InputOrigin.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/Name.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/Parsed.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ParsedValues.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/ParserError.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Parsing/SplitArguments.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/DumpHelpGenerator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/HelpCommand.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/HelpGenerator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/MessageInfo.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Usage/UsageGenerator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/CollectionExtensions.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/Foundation.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/Mutex.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/Platform.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/SequenceExtensions.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/StringExtensions.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/SwiftExtensions.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Utilities/Tree.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/CodingKeyValidator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/NonsenseFlagsValidator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/ParsableArgumentsValidation.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/PositionalArgumentsValidator.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/.build/index-build/checkouts/swift-argument-parser/Sources/ArgumentParser/Validators/UniqueNamesValidator.swift

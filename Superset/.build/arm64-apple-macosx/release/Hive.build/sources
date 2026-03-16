@@ -1,0 +1,14 @@
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/ContentView.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/HiveNotifications.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/GitInfo.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/GitPanelData.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/Project.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/ProjectStore.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/SessionManager.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/TerminalSession.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/SupersetApp.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/GitPanelView.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/ProjectRow.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/SidebarView.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/TerminalSessionView.swift
+/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/TerminalTabView.swift

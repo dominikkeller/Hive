@@ -1,0 +1,91 @@
+{
+  "": {
+    "dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/Hive.d",
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/Hive.o",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/master.swiftdeps"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/ContentView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ContentView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ContentView.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/HiveNotifications.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/HiveNotifications.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/HiveNotifications~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/HiveNotifications.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/HiveNotifications.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/GitInfo.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitInfo.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitInfo~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitInfo.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitInfo.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/GitPanelData.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitPanelData.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitPanelData~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitPanelData.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitPanelData.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/Project.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/Project.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/Project~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/Project.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/Project.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/ProjectStore.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ProjectStore.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ProjectStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ProjectStore.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ProjectStore.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/SessionManager.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SessionManager.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SessionManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SessionManager.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SessionManager.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Models/TerminalSession.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalSession.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalSession~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalSession.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalSession.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/SupersetApp.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SupersetApp.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SupersetApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SupersetApp.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SupersetApp.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/GitPanelView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitPanelView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitPanelView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitPanelView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/GitPanelView.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/ProjectRow.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ProjectRow.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ProjectRow~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ProjectRow.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/ProjectRow.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/SidebarView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SidebarView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SidebarView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SidebarView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/SidebarView.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/TerminalSessionView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalSessionView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalSessionView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalSessionView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalSessionView.dia"
+  },
+  "/Users/dominikkeller/Documents/projects/superset/Superset/Sources/Views/TerminalTabView.swift": {
+    "object": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalTabView.swift.o",
+    "swiftmodule": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalTabView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalTabView.swiftdeps",
+    "diagnostics": "/Users/dominikkeller/Documents/projects/superset/Superset/.build/arm64-apple-macosx/release/Hive.build/TerminalTabView.dia"
+  }
+}
